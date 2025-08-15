@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+        background-color: #343a40;
+}
+.nav-menu {
+    background-color: #343a40;
+}
+.link-nav:hover {
+    background-color:rgb(220 53 69) !important; 
+    border-radius: 0.7rem;
+    transform: scale(0.8);
+    text-transform: uppercase;
+}
+
+.home-link:hover {
+    color: white !important;    
+}
+.pages:hover{
+    background-color:rgb(220 53 69) !important; 
+    border-radius: 0.7rem;
+    text-transform: uppercase;
+}
+.drop-link:hover {
+  transition: 0.5s ease all;
+  background-color:rgb(220 53 69) !important;
+}
+.cards .card i:hover {
+    color:rgb(220 53 69);
+    cursor: pointer;
+}
+
+@media screen and (max-width: 600px) {
+    .logo i,a{
+        font-size: 1.2rem !important;
+    }
+    
+}
+
+.pop-up {
+    position: relative;
+    cursor: pointer;
+}
+.pop-up::after {
+    content: "enjoy 50% discount on black friday";
+    position: absolute;
+    top: 40px;
+    left: 70px;
+    width: 70%;
+    height: 80%;
+    background-color: rgba(205, 92, 92, 90%);
+    transition:  0.4s ease;
+    color:white;
+    font-size: 2.5rem;
+    padding: 1rem;
+    font-weight: bold;
+    opacity: 0;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+.pop-up:hover::after {
+    opacity: 1;
+}
+
+@media screen and (max-width: 471px) {
+    .pop-up::after {
+        content: "enjoy 50% discount on black friday";
+        position: absolute;
+        top: 30px;
+        left: 50px;
+        width: 70%;
+        height: 70%;
+        background-color: rgba(205, 92, 92, 90%);
+        transition:  0.4s ease;
+        color:white;
+        font-size: 1.3rem;
+        padding: 1rem;
+        font-weight: bold;
+    }
+}
+@media screen and (min-width:771px) and (max-width: 1162px){
+    .pop-up::after {
+        content: "enjoy 50% discount on black friday";
+        position: absolute;
+        top: 30px;
+        left: 50px;
+        width: 70%;
+        height: 70%;
+        background-color: rgba(205, 92, 92, 90%);
+        transition:  0.4s ease;
+        color:white;
+        font-size: 1.3rem;
+        padding: 1rem;
+        font-weight: bold;
+    }
+}
